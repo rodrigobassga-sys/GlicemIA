@@ -1,0 +1,25 @@
+{
+  "short_name": "GlimenIA",
+  "name": "GlimenIA · Controle DM1",
+  "description": "Aplicativo de controle glicêmico para diabetes tipo 1 com estimativa de HbA1c e análise de refeições por IA",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#020817",
+  "background_color": "#020817",
+  "orientation": "portrait",
+  "lang": "pt-BR"
+}
